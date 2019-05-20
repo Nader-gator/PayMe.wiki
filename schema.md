@@ -10,7 +10,7 @@
 | `middle_name`     | string    |           optional        |
 | `date_of_birth`   | datetime  |           required        |
 | `phone_number`    | integer   |           optional        |
-| `rent_id`         | integer   |           foreign_key     |
+| `rent_id`         | integer   |    foreign_key,optional   |
 
 ## `landlords`
 | column name       | data type | details                   |
