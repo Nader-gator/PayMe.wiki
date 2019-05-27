@@ -36,18 +36,14 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer  | primary key                     |
 | `rent_id`            | integer  | foreign_key                     |
-| `type`               | option   | ['one_time','recurring']        |
+| `recurring`          | bool     | default: false                  |
 | `due_date`           | datetime | required                        |
 | `recurring_until`    | datetime | optional                        |
 | `active`             | boolean  | required,default=true           |
 | `paid`               | boolean  | required,default=false          |
+| `num_months paid`    | integer  | optional                        |
+| `amount_paid`        | integer  | optional                        |
+| `payment_token`      | datetime | optional                        |
 
-## `transactions`
-| column name          | data type | details                        |
-|:---------------------|:---------:|:-------------------------------|
-| `id`                 | integer   | not null, primary key          |
-| `charge_id`          | integer   | required                       |
-| `amount`             | integer   | required                       |
-| `transaction_id`(tbd)| string    | required, internal stripe stuff|
 
 
